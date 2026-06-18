@@ -1,0 +1,22 @@
+# Cloudflare Workers — Static Assets deployment config
+# Docs: https://developers.cloudflare.com/workers/static-assets/
+#
+# This site is pure static HTML/CSS/JS, so no Worker script (`main`) is
+# required — Wrangler will serve the files in `directory` directly from
+# Cloudflare's edge network.
+#
+# Deploy with:
+#   npm install -g wrangler
+#   wrangler login
+#   wrangler deploy
+#
+# To add server-side logic later (e.g. a contact-form endpoint), add a
+# `main = "./worker.js"` line and an `[assets] binding = "ASSETS"` entry —
+# see worker.js in this folder for a ready-to-extend example.
+
+name = "rj-portfolio"
+compatibility_date = "2026-06-17"
+
+[assets]
+directory = "."
+not_found_handling = "404-page"
