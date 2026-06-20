@@ -531,6 +531,14 @@ p { text-wrap: pretty; }
   padding: 1.75rem;
 }
 .timeline-placeholder { border-style: dashed; opacity: 0.85; }
+.timeline-divider {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  padding-top: 0.25rem;
+}
 .timeline-date {
   font-family: var(--font-mono);
   font-size: 0.8rem;
