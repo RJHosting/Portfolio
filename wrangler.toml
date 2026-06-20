@@ -14,7 +14,7 @@
 # `main = "./worker.js"` line and an `[assets] binding = "ASSETS"` entry —
 # see worker.js in this folder for a ready-to-extend example.
 
-name = "rj-portfolio"
+name = "portfolio"
 compatibility_date = "2026-06-17"
 
 [assets]
